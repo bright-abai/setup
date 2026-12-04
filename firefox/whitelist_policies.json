@@ -88,6 +88,7 @@
         "*://*.drawsql.app/*",
         "*://*.wikipedia.org/*",
         "*://*.developer.mozilla.org/*",
+        "*://*.duckduckgo.com/*",
         "*://*.w3schools.com/*",
         "*://*.pyflo.net/*",
         "*://*.bright.edupage.org/*",
