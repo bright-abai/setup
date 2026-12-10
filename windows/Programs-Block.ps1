@@ -22,15 +22,13 @@ $regsUser = @(
     @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "11", "String", "AvastBrowser.exe"),
     @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "12", "String", "RobloxPlayerBeta.exe"),
     @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "13", "String", "RobloxPlayer.exe"),
-    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "14", "String", "RobloxStudioBeta.exe"),
-    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "15", "String", "RobloxStudio.exe"),
-    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "16", "String", "MinecraftLauncher.exe"),
-    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "17", "String", "minecraft.exe"),
-    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "18", "String", "javaw.exe"),
-    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "19", "String", "KLauncher.exe"),
-    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "20", "String", "LL.exe"),
-    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "21", "String", "StartAllBackCfg.exe"),
-    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "22", "String", "GrannyLegacy.exe")
+    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "14", "String", "MinecraftLauncher.exe"),
+    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "15", "String", "minecraft.exe"),
+    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "16", "String", "javaw.exe"),
+    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "17", "String", "KLauncher.exe"),
+    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "18", "String", "LL.exe"),
+    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "19", "String", "StartAllBackCfg.exe"),
+    @("software\microsoft\windows\currentversion\policies\explorer\disallowrun", "20", "String", "GrannyLegacy.exe")
 )
 
 Edit-RegistriesUser -UserName "student" -Regs $regsUser
