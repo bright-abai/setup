@@ -64,6 +64,7 @@
         "*://localhost/*",
         "file://*/*",
         "*://*.luwo.ai/*",
+        "*://*.247chess.com/*",
         "*://*.kahoot.com/*",
         "*://*.kahoot.it/*",
         "*://*.blooket.com/*",
