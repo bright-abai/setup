@@ -1,8 +1,14 @@
 {
   "policies": {
+    "DisableAppUpdate": true,
+    "BlockAboutProfiles": true,
+    "BlockAboutConfig": true,
+    "BlockAboutSupport": true,
+    "DisableProfileImport": true,
+    "DisableProfileRefresh": true,
+    "DisableFirefoxAccounts": true,
     "OverrideFirstRunPage": "",
     "OverridePostUpdatePage": "",
-    "DisableFirefoxAccounts": false,
     "DisableSetDesktopBackground": false,
     "DisplayBookmarksToolbar": "always",
     "DisplayMenuBar": "never",
